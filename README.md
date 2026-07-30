@@ -19,7 +19,7 @@ Feature requests can be submitted at the [MongoDB feedback portal](https://feedb
 ## Requirements  
 - [HashiCorp Terraform Version Compatibility Matrix](https://registry.terraform.io/providers/mongodb/mongodbatlas/latest/docs#hashicorp-terraform-versionhttpswwwterraformiodownloadshtml-compatibility-matrix) 
 
-- [Go Version](https://golang.org/doc/install) 1.23 (to build the provider plugin)
+- [Go Version](https://golang.org/doc/install) 1.26 or later (to build the provider plugin)
 
 ## Using the Provider
 
